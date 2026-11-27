@@ -19,15 +19,17 @@
 
 [What is it?](https://bkaradzic.github.io/bgfx/overview.html)
 ---
-An improved version of BGFX graphics library for MCBE. Changes variables like: `tmpvar_1` to `_1`.
+Optimized version of *Render Dragon* shader compiler for MCBE that reduces ESSL shader size upto **65%.**
 
+---
+
+<i>Credit is required to `PandaMine5` when using this compiler to make your own shaders!<i>
 ---
 Supported rendering backends:
 
  * Direct3D 9
  * Direct3D 11
  * Direct3D 12
- * GNM (only for licensed PS4 developers, search DevNet forums for source)
  * Metal
  * OpenGL 2.1
  * OpenGL 3.1+
@@ -35,23 +37,7 @@ Supported rendering backends:
  * OpenGL ES 3.1
  * Vulkan
 
-Supported platforms:
 
- * Android (14+, ARM, x86, MIPS)
- * iOS/iPadOS/tvOS (iPhone, iPad, AppleTV)
- * Linux
- * macOS (11+)
- * UWP (Universal Windows, Xbox One)
- * Windows (7+)
-
-Who is using it?
------------------------------------------------------------------------------------------------------
-
-## Minecraft
-
-https://www.minecraft.net/zh-hant/attribution/
-
-![Minecraft screenshot](https://user-images.githubusercontent.com/814772/79185288-57050000-7dcb-11ea-87b4-2126fcd1545b.jpg)
 
 [License (BSD 2-clause)](https://bkaradzic.github.io/bgfx/license.html)
 -----------------------------------------------------------------------
