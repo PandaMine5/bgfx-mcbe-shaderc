@@ -2,39 +2,20 @@
 <img src="https://repository-images.githubusercontent.com/3925242/a4566200-912a-11ea-984f-c387546a3126">
 </p>
 
-[bgfx](https://github.com/bkaradzic/bgfx) - Cross-platform rendering library
-============================================================================
+## Optimized Shaderc
+> [!NOTE]
+> An improved shader compiler for *Render Dragon* that compresses `ESSL` shader size by **-70%**
 
-<p align="center">
-    <a href="#what-is-it">What is it?</a> -
-    <a href="https://bkaradzic.github.io/bgfx/build.html">Building</a> -
-    <a href="https://bkaradzic.github.io/bgfx/examples.html">Examples</a> -
-    <a href="https://bkaradzic.github.io/bgfx/bgfx.html">API Reference</a> -
-    <a href="https://bkaradzic.github.io/bgfx/tools.html">Tools</a> -
-    <a href="#license-bsd-2-clause">License</a>
-</p>
-
-
-[![License](https://img.shields.io/badge/license-BSD--2%20clause-blue.svg)](https://bkaradzic.github.io/bgfx/license.html)
-
-[What is it?](https://bkaradzic.github.io/bgfx/overview.html)
----
-Optimized version of *Render Dragon* shader compiler for MCBE that reduces ESSL shader size upto **65%.**
-
+> Unblock `.exe` on Windows before running 
 ---
 
-<i>Credit is required to `PandaMine5` when using this compiler to make your own shaders!<i>
----
 Supported rendering backends:
 
  * Direct3D 9
  * Direct3D 11
  * Direct3D 12
  * Metal
- * OpenGL 2.1
- * OpenGL 3.1+
- * OpenGL ES 2
- * OpenGL ES 3.1
+ * OpenGL ES 3.0+
  * Vulkan
 
 
